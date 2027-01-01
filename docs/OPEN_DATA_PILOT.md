@@ -2,9 +2,7 @@
 
 Build with `BYTEBUDGET_OPEN_PILOT=true npm run build`, or select `open-pilot`
 in the internal store workflow. The installed client has a bundled catalog
-and uses foreground GPS, with no network calls for discovery. Coverage is
-limited to the bounding boxes in the catalog for central Bologna and Savigno.
-The catalog is a snapshot, so refreshing it requires rebuilding the pilot.
+and uses foreground GPS, with no network calls for discovery. The GPS area now covers the Metropolitan City of Bologna (all 55 municipalities, following ISTAT generalized administrative boundaries as of 1 January 2026, CC BY 4.0; polygon/multipolygon containment including boundaries). The historical catalog (1,414 listings) remains byte-identical. An additional 5,070 Overture Places entries from release 2026-12-16.0 are distributed as separate data files by license group; the 6,484 combined distinct app IDs reach all 55 municipalities, not a guarantee of complete business inventory. The app combines the independent datasets in memory and preserves original IDs and hours; no historic ODbL records or unmatched duplicate overlays are rewritten. An area can still have no recorded venue within 1 km. The catalog is a snapshot, not evidence that a business is currently open. Refreshing it requires verified source data and rebuilding the pilot.
 
 ## Inputs and processing
 
@@ -47,3 +45,10 @@ known weekly hours. It shows unknown hours for missing or unsupported rules.
 The category rail filters the distance-ordered list and keeps the selection
 when the location changes. Specialized categories require explicit source tags
 or taxonomy. A generic bar is shown with the café pictogram.
+
+## Metropolitan additions — 2027-01-01 [Codex]
+
+- Source: Overture Places, release 2026-12-16.0; confidence threshold 0.7, source-reported closed businesses excluded, no opening, customer reviews or prices inferred.
+- 5,070 accepted new IDs; 177 source conflicts held. The original OpenStreetMap/Overture historical catalog is unchanged. The source-specific addition is distributed in `public/overture-metropolitan/`, with manifest checksums and per-record provider/source/field licensing.
+- Licenses: 4,002 new CDLA-only entries; 1,036 with Apache/Foursquare and CDLA components; 32 with CC0 and CDLA components. Complete notices and license texts ship alongside the data, including [NOTICE](../public/overture-metropolitan/NOTICE.txt) and [Foursquare NOTICE](../public/overture-metropolitan/Foursquare-NOTICE.txt). Copyright 2024 Foursquare Labs, Inc. All rights reserved.
+- Modified 2027-01-01: geographic subset, category/address normalisation, source confidence filtering and duplicate exclusion. No claim of on-site verification. Attribution also appears in the app credits.

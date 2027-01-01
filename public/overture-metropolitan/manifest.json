@@ -1,0 +1,274 @@
+{
+  "release": "2026-12-16.0",
+  "modifiedDate": "2027-01-01",
+  "attribution": "Overture Maps Foundation, source providers in each sourceRecords record; Copyright 2024 Foursquare Labs, Inc. All rights reserved.",
+  "source": "https://docs.overturemaps.org/attribution/",
+  "licenses": {
+    "cdla": "CDLA-Permissive-2.0",
+    "apache-cdla": "Apache-2.0 and CDLA-Permissive-2.0",
+    "cc0-cdla": "CC0-1.0 and CDLA-Permissive-2.0"
+  },
+  "splitPolicy": "Original historical catalog remains unchanged. This consists exclusively of Overture Places records independently extracted; not a merged ODbL database. Cross-source duplicate candidate exclusion only. Original IDs preserved.",
+  "files": [
+    {
+      "file": "apache-cdla-01.json",
+      "count": 224,
+      "sha256": "f706059dd6429b557ff37cba7d9aceafaf044a03d6f8bb811880a2aa017a909c",
+      "group": "apache-cdla"
+    },
+    {
+      "file": "apache-cdla-02.json",
+      "count": 226,
+      "sha256": "f57518026c00817c2805df09269789e31ecac9e0e0ab4db585dd7b6baf32ceac",
+      "group": "apache-cdla"
+    },
+    {
+      "file": "apache-cdla-03.json",
+      "count": 226,
+      "sha256": "e8ed8e0eec013926b559c22df54d9c589a4b6c0599fedcfa5a2f81cf9e064bb5",
+      "group": "apache-cdla"
+    },
+    {
+      "file": "apache-cdla-04.json",
+      "count": 227,
+      "sha256": "bb983e3e200f8e35821137b21e90b683d25db9891b28e1029ddf1af0f687f56c",
+      "group": "apache-cdla"
+    },
+    {
+      "file": "apache-cdla-05.json",
+      "count": 133,
+      "sha256": "7bbec1e5b1ea2816ffd39d0cf7f0a8465916eeb84ae138da6b840ee7d324630a",
+      "group": "apache-cdla"
+    },
+    {
+      "file": "cc0-cdla-01.json",
+      "count": 32,
+      "sha256": "276eadc8dc8884c3adb07d27b13c065164738228cd05fc9d9628a79c8371c540",
+      "group": "cc0-cdla"
+    },
+    {
+      "file": "cdla-01.json",
+      "count": 196,
+      "sha256": "d36b48e18ec8791b4ac2eae007949974c27e0c5932e02f0b96c39bceec0d38fc",
+      "group": "cdla"
+    },
+    {
+      "file": "cdla-02.json",
+      "count": 196,
+      "sha256": "d7b35cda2828f63f0f88734eb6851b548935235fc1b3b6cb83414cd441737404",
+      "group": "cdla"
+    },
+    {
+      "file": "cdla-03.json",
+      "count": 198,
+      "sha256": "648857b855b9e771286b93f22e0079526c9aad36b953bffd3f6e34413c12424e",
+      "group": "cdla"
+    },
+    {
+      "file": "cdla-04.json",
+      "count": 199,
+      "sha256": "8a3a17824e52dc22e89822cbf9e7b38f6e51d58bbf4d537f1cf7d1a724530f75",
+      "group": "cdla"
+    },
+    {
+      "file": "cdla-05.json",
+      "count": 198,
+      "sha256": "0f59162d64f6b7137a51d30a530fbe38ce0b36b6be2097ed6e98058fe75e025e",
+      "group": "cdla"
+    },
+    {
+      "file": "cdla-06.json",
+      "count": 204,
+      "sha256": "e3d56cd1bbfa71264cf81897710707126ef818270dc42f6b6e5eebab65f9eaba",
+      "group": "cdla"
+    },
+    {
+      "file": "cdla-07.json",
+      "count": 210,
+      "sha256": "7ea69a70048d41b49c894a55c81630490473f3309f7b1091e08b6eacbc47e136",
+      "group": "cdla"
+    },
+    {
+      "file": "cdla-08.json",
+      "count": 208,
+      "sha256": "7f9fd257b3e62e8932a0b01beb9f24f70edbe0fe74b368ad3c9bf2cbc8a4559a",
+      "group": "cdla"
+    },
+    {
+      "file": "cdla-09.json",
+      "count": 207,
+      "sha256": "c582999ccf6d98940400b041a72f2f8eeb0bbca29860d169959bd54559e20cce",
+      "group": "cdla"
+    },
+    {
+      "file": "cdla-10.json",
+      "count": 210,
+      "sha256": "03a9890c1c94ee2d8e932630aefce8cc5d340928da3f70ba197412df1217c4d2",
+      "group": "cdla"
+    },
+    {
+      "file": "cdla-11.json",
+      "count": 215,
+      "sha256": "97c60290dff4c8bbce0823848bd3e716db9c96777c81f6f8569e47ee475252e0",
+      "group": "cdla"
+    },
+    {
+      "file": "cdla-12.json",
+      "count": 210,
+      "sha256": "38fda5e4a0fed62bc6060a1a24c29649b41ae68ce52fcb67163344aef7d4eeb3",
+      "group": "cdla"
+    },
+    {
+      "file": "cdla-13.json",
+      "count": 214,
+      "sha256": "fd8488ed246afc1291e53ab2570737fb6cb605a04074a2668cc4317dab0e7302",
+      "group": "cdla"
+    },
+    {
+      "file": "cdla-14.json",
+      "count": 210,
+      "sha256": "8a4f21bc4768dea13444df45fb605a5ef6085d5612404f9286a555d79bf2c3ab",
+      "group": "cdla"
+    },
+    {
+      "file": "cdla-15.json",
+      "count": 207,
+      "sha256": "b808824aea2ea6e192caa6351ee6a0533c9cc3e4dc15fe0c08004455d2e70f7f",
+      "group": "cdla"
+    },
+    {
+      "file": "cdla-16.json",
+      "count": 218,
+      "sha256": "c7083eb00a08006682d94982b4076bc331bd60381c1e7fcedd5b34bee7a636cc",
+      "group": "cdla"
+    },
+    {
+      "file": "cdla-17.json",
+      "count": 210,
+      "sha256": "747eb2e7eb5457527919ca07ee15db3cda2ac85f7bf91f8c1fd4366d331ecdf7",
+      "group": "cdla"
+    },
+    {
+      "file": "cdla-18.json",
+      "count": 217,
+      "sha256": "7e8fc3c0e2d906fbd457d2da37c115389731e8bed1789d27a28acfbe8e27901d",
+      "group": "cdla"
+    },
+    {
+      "file": "cdla-19.json",
+      "count": 215,
+      "sha256": "8f5d1f874bd785d075de5e793d17d40bf6a9845438c3bf9af8fdf5b844d30fa2",
+      "group": "cdla"
+    },
+    {
+      "file": "cdla-20.json",
+      "count": 60,
+      "sha256": "4640cdea934d50043f5b084cabde99db2ef4d92d0d4798dcbac9ed27fb790f61",
+      "group": "cdla"
+    }
+  ],
+  "limitations": [
+    "Snapshot, not open now; no verified prices or reviews.",
+    "Historical catalog retained without modifying any original fields; Overture enrichment/matches on old records kept outside production.",
+    "Held conflicts excluded by QA.",
+    "Full municipality boundary assignment uses generalized Istat points, may not imply complete inventory."
+  ],
+  "qa": {
+    "asOf": "2027-01-01",
+    "overtureSourceRelease": "2026-12-16.0",
+    "originalCount": 1414,
+    "newCount": 5070,
+    "total": 6484,
+    "newCandidates": 6278,
+    "confidentThreshold": 0.7,
+    "checks": {
+      "matched_existing_exact_source": 990,
+      "new_venues": 5070,
+      "held_source_id_conflict": 177,
+      "matched_existing_name_distance": 33,
+      "matched_new_name_distance": 8
+    },
+    "municipalities": {
+      "Bologna": 3140,
+      "Valsamoggia": 183,
+      "Budrio": 82,
+      "Castel Maggiore": 92,
+      "Castenaso": 79,
+      "Granarolo dell'Emilia": 55,
+      "Argelato": 62,
+      "Medicina": 64,
+      "San Lazzaro di Savena": 175,
+      "Castel San Pietro Terme": 153,
+      "Imola": 383,
+      "Casalecchio di Reno": 222,
+      "Loiano": 26,
+      "Grizzana Morandi": 20,
+      "Anzola dell'Emilia": 66,
+      "Monte San Pietro": 51,
+      "Gaggio Montano": 32,
+      "Sant'Agata Bolognese": 29,
+      "Calderara di Reno": 56,
+      "Crevalcore": 68,
+      "Pianoro": 78,
+      "Zola Predosa": 96,
+      "Sasso Marconi": 96,
+      "Minerbio": 40,
+      "San Giorgio di Piano": 43,
+      "Ozzano dell'Emilia": 62,
+      "Bentivoglio": 29,
+      "Marzabotto": 32,
+      "Castello d'Argile": 19,
+      "Monterenzio": 24,
+      "San Giovanni in Persiceto": 149,
+      "Vergato": 54,
+      "Castel Guelfo di Bologna": 32,
+      "Monghidoro": 26,
+      "Pieve di Cento": 49,
+      "Fontanelice": 17,
+      "Alto Reno Terme": 65,
+      "Molinella": 65,
+      "Galliera": 21,
+      "Monzuno": 25,
+      "San Benedetto Val di Sambro": 32,
+      "Malalbergo": 42,
+      "Castiglione dei Pepoli": 43,
+      "Dozza": 33,
+      "Mordano": 19,
+      "Sala Bolognese": 30,
+      "Casalfiumanese": 22,
+      "Lizzano in Belvedere": 39,
+      "Borgo Tossignano": 22,
+      "San Pietro in Casale": 49,
+      "Castel d'Aiano": 19,
+      "Baricella": 18,
+      "Camugnano": 29,
+      "Castel di Casio": 17,
+      "Castel del Rio": 10
+    },
+    "categories": {
+      "pizza": 754,
+      "bar": 877,
+      "deli": 141,
+      "cafe": 757,
+      "pub": 124,
+      "restaurant": 2502,
+      "wine": 105,
+      "cocktail": 99,
+      "bakery": 440,
+      "burger": 40,
+      "piadina": 20,
+      "fast_food": 178,
+      "ice_cream": 301,
+      "pastry": 88,
+      "sushi": 52,
+      "food_court": 6
+    },
+    "limitations": [
+      "Preserved original IDs and hours; hours historical, no current opening verified.",
+      "Overture known closed places omitted from new candidates, original records retained for saved-ID continuity.",
+      "Exact source ID conflicts or multiple nearby matches held out.",
+      "Open Overture source data licence per provider, no third-party routing or POI API costs; preserve ODbL separation and attribution for original OSM records.",
+      "Full boundaries tested against ISTAT generalized polygons; no guarantee of complete business inventory."
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+ByteBudget — Overture Places metropolitan Bologna additions (release 2026-12-16.0)
+
+Source: Overture Maps Foundation, https://docs.overturemaps.org/attribution/
+Provider/property/source ID details remain in each record's sourceRecords.
+Copyright 2024 Foursquare Labs, Inc. All rights reserved.
+Foursquare source NOTICE (current official text, © 2026) is supplied unmodified in Foursquare-NOTICE.txt.
+Foursquare data transformed to Overture schema (Overture notice: changed 2026-03-18).
+ByteBudget changes, 2027-01-01: selected and extracted Overture Places records from the metropolitan Bologna scope, filtered confidence and operating status as reported by source, normalised categories and addresses, assigned municipalities using generalized Istat boundaries, and excluded duplicate candidate identities. Data does not imply currently open businesses.
+
+Data files are grouped by applicable licenses. Recipients receive copies of:
+- CDLA-Permissive-2.0.txt
+- Apache-2.0.txt
+- CC0-1.0.txt
+- Foursquare-NOTICE.txt (complete notice)
+The records from the historical OpenStreetMap/Overture catalog are not rewritten or distributed in these additions. Their original, separate open-pilot-catalog.json remains unchanged, with ODbL attribution and Overture source terms.
+Boundary source: ISTAT – generalized administrative boundaries 1 January 2026, CC BY 4.0, https://www.istat.it/storage/cartografia/confini_amministrativi/generalizzati/2026/Limiti01012026_g.zip.
