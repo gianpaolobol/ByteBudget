@@ -10,7 +10,7 @@ if(apiBase){let url;try{url=new URL(apiBase)}catch{throw new Error('BYTEBUDGET_A
 await mkdir('dist',{recursive:true});for(const name of await readdir('dist'))await rm(`dist/${name}`,{recursive:true,force:true});
 await mkdir('dist/client',{recursive:true});
 for(const name of ['index.html','public'])await cp(name,`dist/client/${name}`,{recursive:true});
-if(!openPilot)await rm('dist/client/public/open-pilot-catalog.json',{force:true});
+if(!openPilot)for(const filename of ['open-pilot-catalog.json','bologna-metropolitan-boundaries.json'])await rm(`dist/client/public/${filename}`,{force:true});
 await mkdir('dist/client/src',{recursive:true});await cp('src/style.css','dist/client/src/style.css');
 if(openPilot&&mode!=='live')throw new Error('Open data pilot requires live build mode');
 if(mode==='demo'){const html=await readFile('dist/client/index.html','utf8');await writeFile('dist/client/index.html',html.replace(/<html(?=\s|>)/i,'<html data-demo-preview="true"'));}

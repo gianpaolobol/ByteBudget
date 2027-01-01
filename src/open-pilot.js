@@ -1,6 +1,7 @@
 import catalog from '../public/open-pilot-catalog.json' with {type:'json'};
 import {distanceMeters} from './domain.js';
 import {DISCOVERY_RADIUS} from './discovery-ranking.js';
+import {metropolitanMunicipality} from './bologna-metropolitan.js';
 
 const clock = new Intl.DateTimeFormat('en-GB', {
  timeZone:'Europe/Rome', weekday:'short', hour:'2-digit', minute:'2-digit', hourCycle:'h23',
@@ -50,11 +51,14 @@ function compileHours(hours) {
 const hoursById = new Map(catalog.venues.map(venue=>[venue.id,compileHours(venue.hours)]));
 
 export function openPilotDataset({latitude:lat,longitude:lng,accuracy:locationAccuracy}) {
- const area=catalog.areas.find(({bounds:[west,south,east,north]})=>
-  lng>=west && lng<=east && lat>=south && lat<=north);
+ const municipality=metropolitanMunicipality(lat,lng);
+ // Preserve the pilot's longstanding locality label for Savigno inside
+ // metropolitan Bologna. The old rectangular footprints no longer grant access.
+ const locality=municipality && catalog.areas.find(({name,bounds:[west,south,east,north]})=>
+  name==='Savigno' && lng>=west && lng<=east && lat>=south && lat<=north);
  return {
-  lat,lng,locationAccuracy,city:area?.name||'',country:'IT',currency:'EUR',
-  timeZone:'Europe/Rome',demo:false,openPilot:true,venues:area?catalog.venues:[],
+  lat,lng,locationAccuracy,city:locality?.name||municipality||'',country:'IT',currency:'EUR',
+  timeZone:'Europe/Rome',demo:false,openPilot:true,venues:municipality?catalog.venues:[],
  };
 }
 

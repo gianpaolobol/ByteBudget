@@ -156,6 +156,8 @@ test('open data beta discovers both sources offline and updates coverage as GPS 
  assert.equal(document.querySelector('.notice'),null);
  assert.equal(document.querySelector('.maps-attribution'),null);
  assert.ok(document.querySelector('#credits'));
+ document.querySelector('#credits').onclick();
+ assert.match(document.querySelector('#dialog').textContent,/ISTAT 2026.*CC BY 4.0/);
  const names=()=>[...document.querySelectorAll('#results-list .card h3')].map(e=>e.textContent);
  assert.ok(names().length>100);
  assert.ok(names().includes('Sombrero Bologna'));
@@ -183,9 +185,14 @@ test('open data beta discovers both sources offline and updates coverage as GPS 
 
  emitPosition({timestamp:Date.now(),coords:{latitude:44.3919473,longitude:11.0745599,accuracy:10}});
  assert.ok(names().length>2 && names().length<20);
+ // Recognised metropolitan municipality without nearby catalog coverage.
+ emitPosition({timestamp:Date.now(),coords:{latitude:44.4701,longitude:11.4125,accuracy:10}});
+ assert.equal(names().length,0);
+ assert.equal(document.querySelector('.status').textContent,'');
+ assert.equal(document.querySelector('.empty').hasAttribute('hidden'),false);
  emitPosition({timestamp:Date.now(),coords:{latitude:45.4,longitude:11.2,accuracy:10}});
  assert.equal(names().length,0);
- assert.match(document.querySelector('.status').textContent,/outside the beta areas/);
+ assert.match(document.querySelector('.status').textContent,/outside the Metropolitan City of Bologna/);
  assert.deepEqual(requests,[]);
 });
 

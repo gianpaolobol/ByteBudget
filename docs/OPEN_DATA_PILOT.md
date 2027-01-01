@@ -2,9 +2,7 @@
 
 Build with `BYTEBUDGET_OPEN_PILOT=true npm run build`, or select `open-pilot`
 in the internal store workflow. The installed client has a bundled catalog
-and uses foreground GPS, with no network calls for discovery. Coverage is
-limited to the bounding boxes in the catalog for central Bologna and Savigno.
-The catalog is a snapshot, so refreshing it requires rebuilding the pilot.
+and uses foreground GPS, with no network calls for discovery. The GPS area now covers the Metropolitan City of Bologna (all 55 municipalities, following ISTAT generalized administrative boundaries as of 1 January 2026, CC BY 4.0; polygon/multipolygon containment including boundaries). The food catalog is unchanged and remains concentrated around central Bologna and Savigno. A recognised location elsewhere may still have no recorded venue within 1 km. The catalog is a snapshot, so expanding or refreshing it requires verified source data and rebuilding the pilot.
 
 ## Inputs and processing
 
