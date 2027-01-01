@@ -27,3 +27,4 @@ Segue la versione **1.1.0** (`LINEE_GUIDA.md`).
 ## Registro aggiornamenti
 - 2026-11-26 [Claude] Prima compilazione dai contenuti del repository; le voci "da confermare" vanno verificate.
 - 2027-01-01 [Codex] Correzione geofence open-pilot: intera Città metropolitana di Bologna, confini ISTAT 2026; catalogo ristretto invariato; nessun rilascio.
+- 2027-01-01 [Codex] Catalogo open-pilot ampliato a 6.484 sedi (1.414 storiche + 5.070 Overture Places 2026-12-16.0 in dataset separati), copertura dei 55 comuni; snapshot, non apertura verificata, nessun rilascio.

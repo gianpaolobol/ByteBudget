@@ -1,4 +1,5 @@
 import pilotCatalog from '../public/open-pilot-catalog.json' with {type:'json'};
+import {overtureVenues} from '../src/overture-metropolitan.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import vm from 'node:vm';
@@ -158,6 +159,7 @@ test('open data beta discovers both sources offline and updates coverage as GPS 
  assert.ok(document.querySelector('#credits'));
  document.querySelector('#credits').onclick();
  assert.match(document.querySelector('#dialog').textContent,/ISTAT 2026.*CC BY 4.0/);
+ assert.match(document.querySelector('#dialog').textContent,/Foursquare © 2024.*NOTICE/);
  const names=()=>[...document.querySelectorAll('#results-list .card h3')].map(e=>e.textContent);
  assert.ok(names().length>100);
  assert.ok(names().includes('Sombrero Bologna'));
@@ -185,11 +187,11 @@ test('open data beta discovers both sources offline and updates coverage as GPS 
 
  emitPosition({timestamp:Date.now(),coords:{latitude:44.3919473,longitude:11.0745599,accuracy:10}});
  assert.ok(names().length>2 && names().length<20);
- // Recognised metropolitan municipality without nearby catalog coverage.
+ // Metropolitan municipality now populated from verified source records.
  emitPosition({timestamp:Date.now(),coords:{latitude:44.4701,longitude:11.4125,accuracy:10}});
- assert.equal(names().length,0);
+ assert.ok(names().length>0);
  assert.equal(document.querySelector('.status').textContent,'');
- assert.equal(document.querySelector('.empty').hasAttribute('hidden'),false);
+ assert.equal(document.querySelector('.empty').hasAttribute('hidden'),true);
  emitPosition({timestamp:Date.now(),coords:{latitude:45.4,longitude:11.2,accuracy:10}});
  assert.equal(names().length,0);
  assert.match(document.querySelector('.status').textContent,/outside the Metropolitan City of Bologna/);
@@ -242,7 +244,7 @@ test('gelaterias, pastry shops and delis have their own filters and card icons',
 
 test('piadina, burgers, sushi, cocktail bars and takeaway use separate filters and confirmed data',async()=>{
  const {document,requests}=await boot({ios:true,openPilot:true});
- const byId=new Map(pilotCatalog.venues.map(venue=>[venue.id,venue]));
+ const byId=new Map([...pilotCatalog.venues,...overtureVenues].map(venue=>[venue.id,venue]));
  for(const key of ['piadina','burger','sushi','cocktail','takeaway']){
   const button=document.querySelector(`[data-category-filter="${key}"]`);
   button.onclick();
